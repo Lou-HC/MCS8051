@@ -6,7 +6,8 @@ Started on 3 Aug 2026
 
 // -- Some interesting things to note: -- //
 
-The MCS8051 runs at 11,0592MHz => 11059200 Hertz.
+The AT89LP51RD2 runs at 11,0592MHz => 11059200 Hertz.
+The AT89LP51RD2 is an 8 bit uCon.
 
 We have 12 clocks per cycle, thus:
     11059200 / 12 = 921600 Cycles per second.
