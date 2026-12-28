@@ -1,4 +1,4 @@
-# MS8051
+# MCS8051
 For the MCS8051-Enchanced microcontroller.
 ### Loulan's Lucrative Library ###
    (furthermore: LLL)
